@@ -1,0 +1,8 @@
+{
+  "name": "VIBE — Inclusive Smart TWS Earbuds",
+  "description": "Next-generation smart TWS wireless earbuds combining immersive everyday audio with inclusive assistive listening technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
